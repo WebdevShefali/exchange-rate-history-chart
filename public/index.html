@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exchange Rate History Chart</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+
+    select {
+      padding: 10px;
+      margin: 10px 10px 20px 0;
+    }
+
+    canvas {
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Exchange Rate History</h1>
+
+  <label for="pair">Currency pair:</label>
+  <select id="pair">
+    <option>EUR/USD</option>
+    <option>EUR/GBP</option>
+    <option>GBP/USD</option>
+  </select>
+
+  <label for="range">Period:</label>
+  <select id="range">
+    <option value="2024-h1">Jan to Jun 2024</option>
+    <option value="2024">2024</option>
+    <option value="2023-2024">2023 to 2024</option>
+  </select>
+
+  <p id="msg"></p>
+
+  <canvas
+    id="chart"
+    role="img"
+    aria-label="Historical exchange rate line chart"
+  ></canvas>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+  <script src="chart.js"></script>
+
+</body>
+</html>
